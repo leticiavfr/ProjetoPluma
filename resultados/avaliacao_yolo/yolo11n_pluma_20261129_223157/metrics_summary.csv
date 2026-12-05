@@ -1,0 +1,11 @@
+split,metric,value
+validation,metrics/precision(B),1.0
+validation,metrics/recall(B),1.0
+validation,metrics/mAP50(B),1.0
+validation,metrics/mAP50-95(B),0.8112211221122113
+validation,fitness,0.8112211221122113
+test,metrics/precision(B),1.0
+test,metrics/recall(B),0.8850735760472944
+test,metrics/mAP50(B),1.0
+test,metrics/mAP50-95(B),0.516930693069307
+test,fitness,0.516930693069307

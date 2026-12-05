@@ -1,0 +1,17 @@
+{
+  "fps_amostragem_assumido": 10.0,
+  "intervalo_entre_frames_s": 0.1,
+  "resolucao": {
+    "largura_px": 464,
+    "altura_px": 832
+  },
+  "total_frames_processados": 153,
+  "frames_com_mascara": 53,
+  "frames_sem_mascara": 100,
+  "area_aparente_px": {
+    "min": 8664.0,
+    "max": 89773.0,
+    "media": 64032.47169811321
+  },
+  "observacao": "Medidas em pixels na imagem; deslocamento e velocidade são aparentes, não físicos. Lacunas não foram interpoladas."
+}

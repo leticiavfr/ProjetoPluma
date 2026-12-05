@@ -1,0 +1,30 @@
+{
+  "data_video": "2026-08-19",
+  "hora_local_BRT": "17:36",
+  "hora_UTC": "20:36",
+  "latitude": -23.21175408212964,
+  "longitude": -45.96403876272945,
+  "variaveis_era5": {
+    "u10_m_s": -0.938168887033278,
+    "v10_m_s": 2.0646765066902217,
+    "vento_10m_m_s": 2.2678293449631073,
+    "direcao_origem_graus": 155.56341521755462,
+    "direcao_destino_graus": 335.5634152175546,
+    "temperatura_2m_C": 25.383415053856766,
+    "ponto_orvalho_2m_C": 13.572682458549423,
+    "altura_camada_limite_m": 151.23825124564038
+  },
+  "mascaras": {
+    "fonte_metricas": "/content/drive/MyDrive/projeto_pluma/resultados/refinamento_manual/metricas_geometricas_original_revisada.csv",
+    "sufixo_geometria_usado": "revisada",
+    "correcoes_manuais_reportadas": null,
+    "observacao": "O notebook de refinamento submetido estava com CORRECOES vazio; revisadas são cópias das originais."
+  },
+  "limitacoes": [
+    "ERA5 tem resolução temporal horária e espacial de grade; não é medição local instantânea.",
+    "Vento a 10 m pode diferir do vento na altura da pluma.",
+    "Deslocamento em pixels não é direção geográfica sem calibração da câmera.",
+    "Máscaras que tocam as bordas podem estar truncadas ou incluir regiões ambíguas; revisar visualmente."
+  ],
+  "arquivo_csv": "/content/drive/MyDrive/projeto_pluma/resultados/analise_integrada_era5/serie_integrada_pluma_era5.csv"
+}

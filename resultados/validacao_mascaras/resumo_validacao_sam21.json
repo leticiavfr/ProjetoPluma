@@ -1,0 +1,9 @@
+{
+  "quantidade_frames_avaliados": 1,
+  "iou_medio": 0.851693484865534,
+  "dice_medio": 0.9199076324744774,
+  "frames_avaliados": [
+    100
+  ],
+  "observacao": "Métricas calculadas contra referências manuais; bordas difusas envolvem incerteza."
+}

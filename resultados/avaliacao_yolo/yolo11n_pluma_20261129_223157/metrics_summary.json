@@ -1,0 +1,17 @@
+{
+  "run_id": "yolo11n_pluma_20261129_223157",
+  "validation": {
+    "metrics/precision(B)": 1.0,
+    "metrics/recall(B)": 1.0,
+    "metrics/mAP50(B)": 1.0,
+    "metrics/mAP50-95(B)": 0.8112211221122113,
+    "fitness": 0.8112211221122113
+  },
+  "test": {
+    "metrics/precision(B)": 1.0,
+    "metrics/recall(B)": 0.8850735760472944,
+    "metrics/mAP50(B)": 1.0,
+    "metrics/mAP50-95(B)": 0.516930693069307,
+    "fitness": 0.516930693069307
+  }
+}

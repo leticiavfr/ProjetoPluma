@@ -1,0 +1,23 @@
+# Modelos e pesos
+*.pt
+*.pth
+*.onnx
+
+# Vídeos e dados brutos
+*.mp4
+*.avi
+*.mov
+*.grib
+*.nc
+
+# Arquivos temporários
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Resultados e dados gerados em grande volume
+dados/frames/
+dados/dataset_yolo/
+dados/videos/
+resultados/mascaras_sam21/
+resultados/sobreposicoes_sam21/

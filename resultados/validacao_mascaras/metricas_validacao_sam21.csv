@@ -1,0 +1,2 @@
+frame,tempo_s,pixels_sam,pixels_referencia,iou,dice
+100,10.0,8664,7792,0.851693484865534,0.9199076324744774

@@ -1,0 +1,20 @@
+{
+  "frames": 153,
+  "frames_com_mascara": 53,
+  "frames_com_contato_borda": 50,
+  "mascaras_revisadas_com_remocao_automatica": false,
+  "observacao": "Métricas em pixels; não representam dimensões ou velocidades físicas sem calibração da câmera.",
+  "meteorologia_era5": {
+    "hora_utc": "2026-08-19T20:36:00",
+    "latitude": -23.21175408212964,
+    "longitude": -45.96403876272945,
+    "u10_m_s": -0.938168887033278,
+    "v10_m_s": 2.0646765066902217,
+    "vento10_m_s": 2.2678293449631073,
+    "direcao_origem_graus": 155.56341521755462,
+    "temperatura_2m_C": 25.383415053856766,
+    "ponto_orvalho_2m_C": 13.572682458549423,
+    "blh_m": 151.23825124564038
+  },
+  "csv": "/content/drive/MyDrive/projeto_pluma/resultados/integracao_era5_revisao/metricas_pluma_era5_integradas.csv"
+}

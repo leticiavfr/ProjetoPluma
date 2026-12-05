@@ -1,0 +1,14 @@
+{
+  "metodo": "correção manual por polígonos de inclusão/exclusão",
+  "originais_preservados": true,
+  "remocao_automatica_de_bordas": false,
+  "fps_amostragem": 10.0,
+  "frames_corrigidos": [],
+  "correcoes": {},
+  "observacao": "Frames não listados em CORRECOES permanecem idênticos às máscaras originais. Não houve interpolação entre frames.",
+  "arquivos": {
+    "mascaras_revisadas": "/content/drive/MyDrive/projeto_pluma/resultados/refinamento_manual/mascaras_revisadas",
+    "comparacao_areas": "/content/drive/MyDrive/projeto_pluma/resultados/refinamento_manual/comparacao_areas_original_revisada.csv",
+    "metricas_geometricas": "/content/drive/MyDrive/projeto_pluma/resultados/refinamento_manual/metricas_geometricas_original_revisada.csv"
+  }
+}

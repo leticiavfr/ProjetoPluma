@@ -1,0 +1,33 @@
+{
+  "run_id": "yolo11n_pluma_20261129_143112",
+  "timestamp": "2026-11-29T14:31:18",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cpu",
+  "ultralytics": "8.4.220",
+  "cuda_available": false,
+  "gpu": null,
+  "model_initial_weights": "yolo11n.pt",
+  "dataset_yaml": "/content/drive/MyDrive/projeto_pluma/dados/dataset_yolo/data.yaml",
+  "imgsz": 640,
+  "epochs_requested": 50,
+  "batch": 8,
+  "patience": 15,
+  "seed": 42,
+  "workers": 2,
+  "augmentation": {
+    "hsv_h": 0.01,
+    "hsv_s": 0.2,
+    "hsv_v": 0.15,
+    "degrees": 0.0,
+    "translate": 0.03,
+    "scale": 0.1,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0
+  },
+  "annotation_source": "SAM 2.1 masks converted to YOLO bounding-box pseudo-labels"
+}

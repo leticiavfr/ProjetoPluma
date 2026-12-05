@@ -1,0 +1,62 @@
+{
+  "run_id": "yolo11n_pluma_20261129_223157",
+  "timestamp": "2026-11-29T22:32:03",
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.4.222",
+  "cuda_available": true,
+  "gpu": "Tesla T4",
+  "model_initial_weights": "yolo11n.pt",
+  "dataset_yaml": "/content/drive/MyDrive/projeto_pluma/dados/dataset_yolo/data.yaml",
+  "imgsz": 640,
+  "epochs_requested": 50,
+  "batch": 8,
+  "patience": 15,
+  "seed": 42,
+  "workers": 2,
+  "augmentation": {
+    "hsv_h": 0.01,
+    "hsv_s": 0.2,
+    "hsv_v": 0.15,
+    "degrees": 0.0,
+    "translate": 0.03,
+    "scale": 0.1,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.0,
+    "flipud": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0
+  },
+  "annotation_source": "SAM 2.1 masks converted to YOLO bounding-box pseudo-labels",
+  "best_weights_original": "/content/drive/MyDrive/projeto_pluma/modelos/treinamentos_yolo/yolo11n_pluma_20261129_223157/weights/best.pt",
+  "best_weights_copy": "/content/drive/MyDrive/projeto_pluma/modelos/pesos_yolo/yolo11n_pluma_20261129_223157/best.pt",
+  "last_weights": "/content/drive/MyDrive/projeto_pluma/modelos/treinamentos_yolo/yolo11n_pluma_20261129_223157/weights/last.pt",
+  "training_directory": "/content/drive/MyDrive/projeto_pluma/modelos/treinamentos_yolo/yolo11n_pluma_20261129_223157",
+  "evaluation_directory": "/content/drive/MyDrive/projeto_pluma/resultados/avaliacao_yolo/yolo11n_pluma_20261129_223157",
+  "metrics": {
+    "run_id": "yolo11n_pluma_20261129_223157",
+    "validation": {
+      "metrics/precision(B)": 1.0,
+      "metrics/recall(B)": 1.0,
+      "metrics/mAP50(B)": 1.0,
+      "metrics/mAP50-95(B)": 0.8112211221122113,
+      "fitness": 0.8112211221122113
+    },
+    "test": {
+      "metrics/precision(B)": 1.0,
+      "metrics/recall(B)": 0.8850735760472944,
+      "metrics/mAP50(B)": 1.0,
+      "metrics/mAP50-95(B)": 0.516930693069307,
+      "fitness": 0.516930693069307
+    }
+  },
+  "notes": [
+    "As caixas de treinamento são pseudo-rótulos derivados de máscaras SAM 2.1.",
+    "O dataset atual contém frames de um único vídeo.",
+    "As métricas devem ser interpretadas como exploratórias.",
+    "A validação contém poucos exemplos positivos; suas métricas podem variar muito.",
+    "A avaliação no teste deve ser usada como avaliação final, sem ajuste repetido de hiperparâmetros."
+  ]
+}
