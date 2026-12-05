@@ -223,3 +223,10 @@ O projeto desenvolveu um fluxo computacional que integra detecção de objetos, 
 A combinação do YOLO11n com o SAM 2.1 permitiu identificar e caracterizar visualmente a pluma ao longo de uma sequência de imagens. A integração com o ERA5 ampliou a análise ao possibilitar a comparação das observações com as condições meteorológicas associadas à região e ao horário da gravação.
 
 Os resultados demonstram a viabilidade da abordagem proposta para a caracterização visual de plumas, ao mesmo tempo que evidenciam a importância de considerar as limitações das anotações automáticas, da resolução das imagens e dos dados ambientais.
+
+---
+
+## Autores
+
+* **Letícia Vieira França**
+* **Victor Yo Yin Oliveira**
