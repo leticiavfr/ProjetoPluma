@@ -41,6 +41,8 @@ O vídeo utilizado foi processado para a extração de quadros, com organizaçã
 
 Foram extraídos **153 quadros**, utilizados nas etapas seguintes de segmentação, preparação do conjunto de dados e análise temporal.
 
+https://github.com/user-attachments/assets/070dae11-9d42-469c-a841-ada5f0f1681e
+
 ### 2. Segmentação com SAM 2.1
 
 Foi utilizado o modelo SAM 2.1 para gerar máscaras correspondentes às regiões visualmente identificadas como plumas.
@@ -53,7 +55,7 @@ As máscaras foram utilizadas para:
 
 As máscaras automáticas foram consideradas estimativas da região segmentada, sujeitas a limitações em contornos difusos e regiões de baixo contraste.
 
-![Máscara gerada pelo modelo SAM 2.1](resultados\sobreposicoes_sam21\sobreposicao_0113.jpg)
+<img width="464" height="832" alt="sobreposicao_0113" src="https://github.com/user-attachments/assets/d30f8173-1f07-4715-8dc3-f681b7bb8628" />
 
 ### 3. Preparação do conjunto de dados
 
@@ -136,7 +138,7 @@ Os resultados indicam bom desempenho na identificação da classe pluma. Entreta
 
 A inspeção visual das predições também demonstrou que o modelo consegue identificar a pluma em quadros consecutivos, embora algumas caixas incluam regiões externas à fumaça.
 
-![Identificação da pluma pelo modelo YOLO11n](resultados\avaliacao_yolo\yolo11n_pluma_20261129_223157\predicoes_teste\frame_0117.jpg)
+<img width="464" height="832" alt="frame_0117" src="https://github.com/user-attachments/assets/23622c0c-2f46-4d29-88f2-ccf6827a9c8b" />
 
 ### Segmentação e caracterização
 
