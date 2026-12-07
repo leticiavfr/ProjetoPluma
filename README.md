@@ -6,7 +6,7 @@ O projeto combina modelos de detecção e segmentação de imagens com análise 
 
 ---
 
-## Objetivos
+## Objetivos e perguntas de pesquisa
 
 Desenvolver um fluxo computacional capaz de:
 
@@ -17,6 +17,14 @@ Desenvolver um fluxo computacional capaz de:
 - Integrar observações visuais a dados meteorológicos;
 - Comparar o deslocamento aparente da pluma com as condições de vento;
 - Avaliar o desempenho e as limitações das técnicas utilizadas.
+
+A partir dos métodos implementados, foram consideradas as seguintes questões:
+
+1. **Detecção:** o modelo YOLO11n é capaz de identificar a pluma de fumaça nas imagens analisadas?
+2. **Segmentação:** o SAM 2.1 consegue representar a forma visível da pluma de maneira consistente?
+3. **Análise geométrica e temporal:** como a área aparente, as dimensões, a orientação e o centroide da pluma variam ao longo dos frames?
+
+As análises são realizadas considerando as limitações dos dados disponíveis, especialmente a resolução temporal e espacial das informações meteorológicas e a ausência de calibração da câmera para conversão das medidas em grandezas físicas.
 
 ## Tecnologias utilizadas
 
