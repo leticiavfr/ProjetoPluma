@@ -55,7 +55,19 @@ As máscaras foram utilizadas para:
 
 As máscaras automáticas foram consideradas estimativas da região segmentada, sujeitas a limitações em contornos difusos e regiões de baixo contraste.
 
-<img width="464" height="832" alt="sobreposicao_0113" src="https://github.com/user-attachments/assets/d30f8173-1f07-4715-8dc3-f681b7bb8628" />
+**Máscaras:**
+<p align="center">
+  <img width="30%" src="https://github.com/user-attachments/assets/6d756801-71a5-4db7-859e-6540c40b315c" />
+  <img width="30%" src="https://github.com/user-attachments/assets/d30f8173-1f07-4715-8dc3-f681b7bb8628" />
+  <img width="30%" src="https://github.com/user-attachments/assets/865506be-7d8b-4bb3-a9dc-fa62415ef615" />
+</p>
+
+**Sobreposições:**
+<p align="center">
+    <img width="30%" src="https://github.com/user-attachments/assets/f54de694-c666-4ed4-8711-b6b2f91f9455" />
+    <img width="30%" src="https://github.com/user-attachments/assets/3a19b394-7896-4a60-93b8-159e0e89e314" />
+    <img width="30%" src="https://github.com/user-attachments/assets/f77d46cc-9f8d-4410-9a62-28aa9d7be6f8" />
+</p>
 
 ### 3. Preparação do conjunto de dados
 
@@ -103,6 +115,12 @@ Essas informações foram organizadas em séries temporais para observar as muda
 
 As medidas representam projeções na imagem e não dimensões físicas reais, uma vez que não foi realizada calibração espacial da câmera.
 
+<p align="center">
+    <img width="30%" src="https://github.com/user-attachments/assets/49bc1e60-fd3a-45cd-9253-42540f86cb08" />
+    <img width="30%" src="https://github.com/user-attachments/assets/28c8570c-9016-46b6-9fec-466aa3dae73e" />
+    <img width="30%" src="https://github.com/user-attachments/assets/70c0b927-8dc3-45a2-9e7e-50067bd7f4a4" />
+</p>
+
 ### 6. Integração com dados meteorológicos ERA5
 
 Foram utilizados dados do Copernicus ERA5 para obter informações meteorológicas associadas à localização e ao horário da gravação.
@@ -138,8 +156,9 @@ Os resultados indicam bom desempenho na identificação da classe pluma. Entreta
 
 A inspeção visual das predições também demonstrou que o modelo consegue identificar a pluma em quadros consecutivos, embora algumas caixas incluam regiões externas à fumaça.
 
-<img width="464" height="832" alt="frame_0117" src="https://github.com/user-attachments/assets/23622c0c-2f46-4d29-88f2-ccf6827a9c8b" />
-
+<p align="center">
+    <img width="300" height="539" alt="frame_0117" src="https://github.com/user-attachments/assets/23622c0c-2f46-4d29-88f2-ccf6827a9c8b" />
+</p>
 ### Segmentação e caracterização
 
 A segmentação com SAM 2.1 permitiu obter máscaras para os 153 quadros analisados. As máscaras serviram de base para a extração das características geométricas e para a observação da evolução visual da pluma.
