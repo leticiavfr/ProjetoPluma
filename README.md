@@ -253,6 +253,12 @@ Os resultados demonstram a viabilidade da abordagem proposta para a caracteriza�
 
 ---
 
+## Apresentação em vídeo
+
+https://youtu.be/_QTAYtwgRlQ?si=yt7kc4Dn7msSb7-l
+
+---
+
 ## Autores
 
 * **Letícia Vieira França**
